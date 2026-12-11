@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "active": false,
+  "campaignID": "launch-2026-999",
+  "code": "LAUNCH999",
+  "redeemURL": "https://apps.apple.com/redeem?ctx=offercodes&id=1523171222&code=LAUNCH999",
+  "savingsPercent": 33,
+  "promoDisplayPrices": {
+    "USD": "$9.99",
+    "EUR": "€9.99",
+    "GBP": "£9.99",
+    "CAD": "$12.99",
+    "AUD": "$14.99"
+  }
+}
